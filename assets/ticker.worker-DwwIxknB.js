@@ -1,0 +1,1 @@
+setInterval(()=>postMessage(null),1e3/{port:3e3,tickRate:20,interpolationDelay:0}.tickRate);
